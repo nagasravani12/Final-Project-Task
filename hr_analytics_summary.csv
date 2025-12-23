@@ -1,0 +1,7 @@
+Metric,Value
+Total_Employees,2000.0
+Current_Attrition_Rate,0.3735
+High_Risk_Employees,374.0
+Medium_Risk_Employees,704.0
+Model_Accuracy,0.615
+Model_AUC,0.6282253536190807
